@@ -5,10 +5,13 @@
 I'm a Computer Science graduate interested in building practical software applications and exploring Artificial Intelligence and Machine Learning.
 
 ### 💻 Technical Skills
-- **Programming:** Python
-- **Web Development:** HTML, CSS, Django
-- **Databases:** MySQL, MongoDB
-- **Areas of Interest:** Machine Learning, Deep Learning, AI
+- **Languages:** Python
+- **Frontend:** HTML, CSS
+- **Backend:** Django
+- **Databases:** MySQL, MongoDB, SQLite
+- **Core Concepts:** Data Structures & Algorithms, CRUD Operations, REST APIs
+- **AI/ML:** Machine Learning, Deep Learning, Natural Language Processing
+- **Tools:** Git, GitHub, VS Code
 
 ### 🚀 Projects
 More projects coming soon. Check my repositories for updates.
